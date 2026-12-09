@@ -4,3 +4,7 @@
 
 <p align="center"><b>not a stuffed toy.</b> just a plush with commit access.</p>
 
+
+<p align="center">
+  <a href="https://coralctrl-stats.coralctrl.workers.dev/dash?k=6160bc9518995c36634771893e2a528e7178">stats</a>
+</p>
